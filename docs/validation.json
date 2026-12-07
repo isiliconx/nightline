@@ -1,0 +1,43 @@
+{
+  "engine": "Chromium 131.0.6778.0 with SwiftShader",
+  "simulation": {
+    "loopSeconds": 48,
+    "stairRoutes": 9,
+    "escalators": 4,
+    "gates": 7,
+    "upperDoorRange": [
+      0,
+      1
+    ],
+    "lowerDoorRange": [
+      0,
+      1
+    ],
+    "actorRoutes": 136,
+    "peakPeople": 94,
+    "peakRiders": 9,
+    "minimumSampledSameLaneGapMeters": 1.16,
+    "proceduralTextures": 89,
+    "uniqueGeometries": 436
+  },
+  "rendered": {
+    "drawCalls": 887,
+    "triangles": 452658,
+    "startAndEndFrameSha256": "5238e18dc8185d6bf31bc2e436dbb7ab341b72854da04edf5b442a3bd0bfdc54",
+    "hashInput": "SHA-256 of the canvas PNG data URL from the reported Chromium run"
+  },
+  "interaction": {
+    "desktopOrbitRadians": 6.3437,
+    "wheelZoom": "passed",
+    "idleResume": "passed",
+    "touchViewportPx": [
+      430,
+      880
+    ],
+    "touchDragAndPinch": "passed",
+    "reducedMotion": "passed"
+  },
+  "externalRequests": 0,
+  "browserErrors": 0,
+  "standaloneSha256": "b2bfc74bda8337dc7e7ce3ae3948609a9cddfd050f2bdd17eb3c12f329afd47f"
+}
